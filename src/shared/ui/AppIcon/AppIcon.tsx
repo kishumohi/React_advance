@@ -1,5 +1,5 @@
 import type { FunctionComponent, SVGProps } from 'react';
-import styles from './Appicon.module.scss';
+import styles from './AppIcon.module.scss';
 import { cn } from '@/shared/lib';
 
 type AppIconTheme = 'clean' | 'background';
